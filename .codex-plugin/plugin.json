@@ -1,0 +1,23 @@
+{
+  "name": "prevue",
+  "version": "1.2.0",
+  "description": "Review Revit (.rvt), Rhino (.3dm), SketchUp (.skp), IFC, DXF, DWG, and GLB models live in Prevue. Run clash detection, clearance checks, quantity takeoffs, geometry audits, section cuts, and viewport snapshots.",
+  "author": {
+    "name": "Spacio Techtonics",
+    "url": "https://prevue.spaciotechtonics.info"
+  },
+  "homepage": "https://github.com/SPACIO-TECHTONICS/prevue-mcp#readme",
+  "repository": "https://github.com/SPACIO-TECHTONICS/prevue-plugin-codex",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Prevue — 3D & BIM Review",
+    "shortDescription": "Live 3D CAD/BIM model inspection, takeoffs, and clash checks",
+    "logo": "./assets/logo.svg",
+    "defaultPrompt": [
+      "Inspect the active model and list layers, rooms, units, and object counts",
+      "Run quantity takeoffs grouped by layer",
+      "Detect clashes between structural and MEP layers"
+    ]
+  }
+}

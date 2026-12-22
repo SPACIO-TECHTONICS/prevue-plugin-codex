@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prevue_mcp": {
+      "type": "http",
+      "url": "https://prevue.spaciotechtonics.info/mcp"
+    }
+  }
+}
