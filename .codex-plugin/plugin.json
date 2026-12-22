@@ -6,13 +6,13 @@
     "name": "Spacio Techtonics",
     "url": "https://prevue.spaciotechtonics.info"
   },
-  "homepage": "https://github.com/SPACIO-TECHTONICS/prevue-mcp#readme",
+  "homepage": "https://prevue.spaciotechtonics.info/docs",
   "repository": "https://github.com/SPACIO-TECHTONICS/prevue-plugin-codex",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Prevue — 3D & BIM Review",
-    "shortDescription": "Live 3D CAD/BIM model inspection, takeoffs, and clash checks",
+    "shortDescription": "3D BIM review, clashes & QTO",
     "logo": "./assets/logo.svg",
     "defaultPrompt": [
       "Inspect the active model and list layers, rooms, units, and object counts",

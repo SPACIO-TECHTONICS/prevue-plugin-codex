@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "prevue",
+  "version": "1.2.0",
+  "description": "Review Revit (.rvt), Rhino (.3dm), SketchUp (.skp), IFC, DXF, DWG, and GLB models live in Prevue with clash detection, clearance checks, quantity takeoffs, section cuts, and BCF/PDF exports.",
+  "author": {
+    "name": "Spacio Techtonics",
+    "url": "https://prevue.spaciotechtonics.info"
+  },
+  "homepage": "https://prevue.spaciotechtonics.info/docs",
+  "repository": "https://github.com/SPACIO-TECHTONICS/prevue-plugin-codex",
+  "license": "GPL-3.0-only",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Prevue 3D & BIM",
+        "shortDescription": "3D BIM review, clashes & QTO",
+        "longDescription": "Connect ChatGPT and Codex to your active Prevue browser session over OAuth 2.1 to inspect Revit (.rvt), Rhino (.3dm), SketchUp (.skp), IFC, DXF, DWG, and GLB models. Detect geometric clashes, check minimum clearances, calculate quantity takeoffs, cut section planes, capture viewport snapshots, manage review issues, and export BCF 2.1, PDF, IFC4, and DXF reports.",
+        "developerName": "Spacio Techtonics",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive",
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": "Inspect the active model and list layers, rooms, units, and object counts",
+        "logo": "./assets/logo.svg"
+      }
+    }
+  }
+}
